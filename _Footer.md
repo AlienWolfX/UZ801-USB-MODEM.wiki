@@ -1,1 +1,1 @@
-Meow meow meow meow
+Copyright © Allen Cruiz 2025
