@@ -1,1 +1,0 @@
-Copyright © Allen Cruiz 2025
